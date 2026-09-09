@@ -1,0 +1,1 @@
+Algorithm -> Pseudocode -> Dry Run -> Code

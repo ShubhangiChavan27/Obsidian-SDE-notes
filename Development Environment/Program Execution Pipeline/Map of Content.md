@@ -1,0 +1,2 @@
+
+Program Execution Pipeline is conceptually a _bridge_ — half CS theory (compiler/assembler/linker, which you learned in college), half practical tooling (build systems, debuggers, which live in Development Environment). Keeping it top-level with its one overview note, and letting it _link into_ both Development Environment and eventually Computer Science, is more future-proof than forcing it to live inside just one folder.

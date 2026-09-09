@@ -1,0 +1,2 @@
+Permutation = Arrangement
+Combination = Selection

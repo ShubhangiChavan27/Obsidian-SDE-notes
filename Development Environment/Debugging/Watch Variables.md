@@ -1,0 +1,3 @@
+You tell the debugger "alert me the moment this variable's value changes," instead of manually checking it at every [[Breakpoints|breakpoint]].
+
+In [[Gdb]], the simpler version practiced so far is `print x` — a one-time read of the current value while paused. A true watchpoint goes further and breaks execution automatically on any write to that variable, useful for tracking down exactly _where_ a value gets corrupted or changed unexpectedly.
