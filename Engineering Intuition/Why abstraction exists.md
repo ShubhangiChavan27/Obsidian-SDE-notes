@@ -1,3 +1,3 @@
 [[Operating System Basics]]
-[[System Design]]
+[[Introduction to System Design]]
 [[OOP]]

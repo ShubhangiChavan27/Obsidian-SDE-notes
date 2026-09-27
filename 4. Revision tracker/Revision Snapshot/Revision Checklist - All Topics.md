@@ -63,17 +63,17 @@ Fill in the "Approach" and "Why it works" lines as you solve each problem, so th
 
 ### Matrix
 
-- [ ] Matrix Diagonal Sum
-- [ ] **Spiral Matrix (m x n)** Approach: boundary tracking (top, bottom, left, right). Confirm you remember why the boundaries shrink after each direction pass.
-- [ ] Spiral Matrix (n x n)
+- [x] Matrix Diagonal Sum
+- [x] **Spiral Matrix (m x n)** Approach: boundary tracking (top, bottom, left, right). Confirm you remember why the boundaries shrink after each direction pass.
+- [x] Spiral Matrix (n x n)
 - [ ] Zero One Matrix
-- [ ] Transpose Matrix
-- [ ] Richest Customer Wealth
-- [ ] Search a 2D Matrix - Binary Staircase
-- [ ] K Weakest Rows in a Matrix
-- [ ] Special Position Binary Matrix
-- [ ] Submatrix Sum
-- [ ] Reshape The Matrix
+- [x] Transpose Matrix
+- [x] Richest Customer Wealth
+- [x] Search a 2D Matrix - Binary Staircase
+- [x] K Weakest Rows in a Matrix
+- [x] Special Position Binary Matrix
+- [x] Submatrix Sum
+- [x] Reshape The Matrix
 
 ## Binary Search
 
@@ -139,7 +139,7 @@ Fill in the "Approach" and "Why it works" lines as you solve each problem, so th
 
 ## Prefix-Suffix
 
-- [ ] Prefix Suffix Arrays
+- [x] Prefix Suffix Arrays
 - [ ] Product of Array Except Self
 
 ## Heaps
