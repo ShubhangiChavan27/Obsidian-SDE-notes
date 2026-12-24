@@ -19,5 +19,5 @@ $$ {}^{n}P_{r} = \frac{n!}{(n-r)!} $$
 
 **Used for:** Counting the number of ways to arrange r items out of n distinct items, where order matters.
 
-**Context:** [[Next Permutation]]
+**Context:** [[1.2. Data Structure and Algorithm/Module 1- Linear DSA/Arrays/Array Manipulation/Next Permutation]]
 

@@ -10,7 +10,7 @@ Use Multi-Source BFS when the question says:
     
 - Rotten Oranges
     
-- [[Zero One Matrix]]
+- [[3. Zero One Matrix - Brute Force]]
     
 - Multiple fire sources spreading
     

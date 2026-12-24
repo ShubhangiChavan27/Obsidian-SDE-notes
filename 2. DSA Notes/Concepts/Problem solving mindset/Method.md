@@ -2,7 +2,7 @@
 
 # How logic gets built when I'm stuck — the question sequence
 
-Reference this whenever starting a new problem and the approach isn't obvious yet. This is the _pattern_ of questions that worked for the [[Zero One Matrix]] BFS problem — reusable on other problems too.
+Reference this whenever starting a new problem and the approach isn't obvious yet. This is the _pattern_ of questions that worked for the [[3. Zero One Matrix - Brute Force]] BFS problem — reusable on other problems too.
 
 ## 1. Test the wrong idea against a concrete example first
 
